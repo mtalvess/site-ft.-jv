@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presença de Elite · Campina Grande</title>
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+        @theme {
+            --font-serif: "Cormorant Garamond", serif;
+            --font-sans: "Montserrat", sans-serif;
+            --color-gold: #B89A5A;
+            --color-gold-light: #D4B87A;
+            --color-ink: #0e0d0b;
+            --color-border-gold: rgba(184, 154, 90, 0.3);
+        }
+
+        body {
+            @apply bg-ink text-[#e8e2d9] font-sans overflow-x-hidden selection:bg-gold/30;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s cubic-bezier(0.21, 0.47, 0.32, 0.98), transform 0.8s cubic-bezier(0.21, 0.47, 0.32, 0.98);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="scroll-smooth">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-6 md:px-12 py-6 bg-ink/80 backdrop-blur-md border-b border-gold/20">
+        <div class="font-serif text-lg md:text-xl tracking-widest text-gold-light">
+            PRESENÇA <span class="italic">de Elite</span>
+        </div>
+        <div class="flex gap-4 md:gap-8 items-center text-[10px] uppercase tracking-[0.2em] font-semibold text-gold/60">
+            <span class="hidden md:inline">Campina Grande, PB</span>
+            <div class="hidden md:block h-4 w-[1px] bg-gold/20"></div>
+            <a href="#diagnostico" class="text-gold hover:text-gold-light transition-colors">Diagnóstico →</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="min-h-screen flex flex-col justify-center pt-32 px-6 md:px-[12%] relative overflow-hidden bg-[radial-gradient(ellipse_60%_50%_at_80%_50%,rgba(184,154,90,0.06)_0%,transparent_70%)]">
+        <div class="absolute top-0 right-0 p-12 pointer-events-none opacity-[0.03] font-serif italic text-[clamp(120px,18vw,240px)] leading-none text-gold z-0 select-none whitespace-nowrap">
+            Elite
+        </div>
+        
+        <div class="relative z-10">
+            <div class="flex items-center gap-4 text-[10px] uppercase tracking-[0.3em] text-gold font-bold mb-8 reveal">
+                <div class="h-[1px] w-8 bg-gold"></div>
+                Rainha da Borborema · Agência Boutique
+            </div>
+
+            <h1 class="font-serif text-[clamp(40px,7vw,76px)] font-light leading-[1.1] max-w-[820px] mb-6 reveal">
+                Você <span class="italic text-gold">construiu</span> algo real.<br>
+                O mundo digital ainda não sabe.
+            </h1>
+
+            <p class="text-lg md:text-[19px] font-light leading-relaxed text-[#e8e2d9]/60 max-w-xl mb-12 reveal">
+                Existe uma lacuna entre o que você entrega e o que os clientes certos conseguem enxergar. 
+                Nós fechamos essa lacuna — com estratégia, não com achismo.
+            </p>
+
+            <div class="flex flex-wrap gap-4 mb-12 reveal">
+                <a href="https://wa.me/5581995655408" target="_blank" class="bg-gold text-ink px-10 py-4 text-[11px] font-bold uppercase tracking-widest hover:bg-gold-light transition-colors">
+                    Solicitar Conversa
+                </a>
+                <a href="#diagnostico" class="border border-gold/30 text-gold px-10 py-4 text-[11px] font-bold uppercase tracking-widest hover:bg-gold/10 transition-colors">
+                    Ver Metodologia
+                </a>
+            </div>
+
+            <div class="border-l-2 border-gold pl-6 py-2 text-sm italic text-[#e8e2d9]/50 max-w-md leading-relaxed reveal">
+                "O problema não é o que você faz. É o que o cliente enxerga antes de falar com você."
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-[5%] right-[5%] h-[0.5px] bg-gradient-to-r from-transparent via-gold to-transparent opacity-30"></div>
+    </section>
+
+    <!-- O DIAGNÓSTICO HONESTO -->
+    <section id="dor" class="py-20 md:py-32 px-6 md:px-[12%] bg-[#141210]">
+        <div class="text-[10px] items-center gap-3 mb-6 uppercase tracking-widest text-gold font-bold flex">
+            O Diagnóstico Honesto
+            <div class="h-[0.5px] bg-gold/30 flex-1"></div>
+        </div>
+        <h2 class="font-serif text-[clamp(28px,4vw,42px)] font-light leading-[1.25] max-w-[640px] mb-12 reveal">
+            Você domina o seu mercado.<br>
+            <span class="italic text-gold">O Google não aponta para você primeiro.</span>
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-10 md:gap-20 items-start">
+            <div class="space-y-6 reveal">
+                <p class="text-sm leading-[1.9] text-[#e8e2d9]/65">
+                    Tem empresário na Paraíba que carrega <strong class="text-[#e8e2d9] font-medium">20 anos de expertise</strong> nas mãos, atende melhor que qualquer concorrente e ainda assim perde cliente para uma operação menor — porque aquela operação aparece antes e cobra o preço que quer.
+                </p>
+                <p class="text-sm leading-[1.9] text-[#e8e2d9]/65">
+                    Um site sem propósito, um Instagram desatualizado ou um Google sem avaliações comunicam uma coisa só: <strong class="text-[#e8e2d9] font-medium">amadorismo</strong>. E isso não combina com o que você construiu.
+                </p>
+            </div>
+            
+            <div class="relative border-l-2 border-gold pl-10 py-5 reveal">
+                <div class="font-serif text-xl sm:text-2xl font-light italic text-[#e8e2d9]/80 leading-[1.6]">
+                    O problema não é o que você faz.<br>
+                    É o que o cliente enxerga antes de falar com você.
+                </div>
+                <span class="absolute top-[-10px] left-[20px] font-serif text-8xl text-gold opacity-15 leading-none pointer-events-none">"</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PILARES -->
+    <section id="pilares" class="py-20 md:py-32 px-6 md:px-[12%]">
+        <div class="text-[10px] items-center gap-3 mb-6 uppercase tracking-widest text-gold font-bold flex">
+            O que muda na prática
+            <div class="h-[0.5px] bg-gold/30 flex-1"></div>
+        </div>
+        <h2 class="font-serif text-[clamp(28px,4vw,42px)] font-light mb-12 max-w-[500px] reveal">
+            Quatro resultados.<br>Nenhum jargão.
+        </h2>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- Pillar 1 -->
+            <div class="bg-[#151310] border border-gold/10 p-8 h-full flex flex-col justify-between hover:border-gold/40 transition-colors reveal group">
+                <div class="font-serif text-3xl text-gold/20 font-light mb-8 group-hover:text-gold/40 transition-colors">01</div>
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-[0.1em] mb-3 text-gold/80">Autoridade</h3>
+                    <p class="text-[11px] leading-relaxed text-[#e8e2d9]/50">Fim da guerra por preço. Seja procurado por quem valoriza.</p>
+                </div>
+            </div>
+            <!-- Pillar 2 -->
+            <div class="bg-[#151310] border border-gold/10 p-8 h-full flex flex-col justify-between hover:border-gold/40 transition-colors reveal group">
+                <div class="font-serif text-3xl text-gold/20 font-light mb-8 group-hover:text-gold/40 transition-colors">02</div>
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-[0.1em] mb-3 text-gold/80">Eficiência</h3>
+                    <p class="text-[11px] leading-relaxed text-[#e8e2d9]/50">O WhatsApp apita menos, mas com leads prontos.</p>
+                </div>
+            </div>
+            <!-- Pillar 3 -->
+            <div class="bg-[#151310] border border-gold/10 p-8 h-full flex flex-col justify-between hover:border-gold/40 transition-colors reveal group">
+                <div class="font-serif text-3xl text-gold/20 font-light mb-8 group-hover:text-gold/40 transition-colors">03</div>
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-[0.1em] mb-3 text-gold/80">Controle</h3>
+                    <p class="text-[11px] leading-relaxed text-[#e8e2d9]/50">Demanda consistente sem depender de indicação.</p>
+                </div>
+            </div>
+            <!-- Pillar 4 -->
+            <div class="bg-[#151310] border border-gold/10 p-8 h-full flex flex-col justify-between hover:border-gold/40 transition-colors reveal group">
+                <div class="font-serif text-3xl text-gold/20 font-light mb-8 group-hover:text-gold/40 transition-colors">04</div>
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-[0.1em] mb-3 text-gold/80">Foco</h3>
+                    <p class="text-[11px] leading-relaxed text-[#e8e2d9]/50">Você cuida do negócio. O digital fica com a gente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIAGNÓSTICO -->
+    <section id="diagnostico" class="py-20 md:py-32 px-6 md:px-[12%] bg-[#0a0906]">
+        <div class="text-[10px] items-center gap-3 mb-6 uppercase tracking-widest text-gold font-bold flex">
+            Por onde começar
+            <div class="h-[0.5px] bg-gold/30 flex-1"></div>
+        </div>
+        <div class="grid lg:grid-cols-[1fr,auto] gap-16 items-start">
+            <div class="reveal">
+                <h2 class="font-serif text-[clamp(28px,4vw,42px)] font-light leading-[1.25] mb-6">
+                    Protocolo de<br><span class="italic text-gold">Diagnóstico Digital</span>
+                </h2>
+                <p class="text-sm leading-[1.9] text-[#e8e2d9]/65 mb-8 max-w-[560px]">
+                    Antes de qualquer proposta, aplicamos um mapeamento cirúrgico da sua presença digital atual. Não é uma conversa vaga. É uma análise objetiva de onde seu negócio perde autoridade e deixa dinheiro na mesa.
+                </p>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex gap-4 text-[13px] leading-[1.7] text-[#e8e2d9]/60 pb-4 border-b border-gold/10">
+                        <span class="text-gold">—</span> Auditoria de todos os pontos de contato digitais
+                    </li>
+                    <li class="flex gap-4 text-[13px] leading-[1.7] text-[#e8e2d9]/60 pb-4 border-b border-gold/10">
+                        <span class="text-gold">—</span> Mapeamento dos 3 principais gargalos de aquisição
+                    </li>
+                    <li class="flex gap-4 text-[13px] leading-[1.7] text-[#e8e2d9]/60 pb-4 border-b border-gold/10">
+                        <span class="text-gold">—</span> Relatório executivo com prioridades claras
+                    </li>
+                </ul>
+            </div>
+
+            <div class="bg-[#13110e] border border-gold/30 p-8 sm:p-10 relative overflow-hidden reveal">
+                <div class="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent"></div>
+                <div class="flex justify-between items-start mb-6">
+                    <div class="text-[9px] uppercase tracking-[0.2em] text-gold/70">Protocolo de Diagnóstico</div>
+                    <div class="text-2xl font-serif text-gold-light">R$ 300</div>
+                </div>
+                <h3 class="font-serif text-2xl mb-6 italic">Mapeamento de Presença</h3>
+                <div class="pt-6 border-t border-gold/10 text-[10px] text-[#e8e2d9]/40 italic">
+                    Sessão única · Presencial ou Remota · Entrega em 48h
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-24 md:py-32 px-6 md:px-[12%] text-center relative overflow-hidden bg-ink">
+        <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 font-serif text-[clamp(80px,15vw,180px)] font-light italic text-gold/[0.03] select-none whitespace-nowrap z-0">
+            Início
+        </div>
+        <div class="relative z-10">
+            <h2 class="font-serif text-[clamp(32px,5vw,56px)] font-light leading-[1.2] mb-6 reveal">
+                Se faz sentido conversar,<br><span class="italic text-gold">a conversa acontece.</span>
+            </h2>
+            <p class="text-base text-[#e8e2d9]/50 mb-12 leading-relaxed max-w-2xl mx-auto reveal">
+                Sem formulários. Uma conversa direta e focada no seu negócio.
+            </p>
+            <a href="https://wa.me/5581995655408" target="_blank" class="bg-gold text-ink px-12 py-5 text-[11px] font-bold uppercase tracking-widest hover:bg-gold-light transition-all shadow-xl shadow-gold/5 reveal">
+                Solicitar uma Conversa
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="px-6 md:px-12 py-12 border-t border-gold/10 flex flex-col md:flex-row items-center justify-between gap-6 text-[10px] text-[#e8e2d9]/30 uppercase tracking-widest">
+        <p>© 2026 Presença de Elite · Campina Grande</p>
+        <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 items-center text-center">
+            <p>CNPJ 00.000.000/0001-00</p>
+            <div class="hidden sm:block h-3 w-[1px] bg-gold/10"></div>
+            <p>Estratégia · Marca · Performance</p>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal animation logic
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
